@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: fakeredis
-  version: "2.41.0"
+  version: "2.42.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: a10d97197e6c6e9e98affc10abba9fb0efa9bc5671bbc425dca7f47063c2c577
+  sha256: d61574efa23a72cd8e67c1c15a36fea793d379f33d31c7dc1c027f4b977582fa
 
 build:
   number: 0
